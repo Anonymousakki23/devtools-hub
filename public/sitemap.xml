@@ -79,8 +79,8 @@
 <url><loc>https://devtools-hub.pages.dev/tools/zylon-ai-private-gpt/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/dockur-windows/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/expo-expo/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/sickcodes-docker-osx/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/quantumnous-new-api/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/sickcodes-docker-osx/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/ionic-team-ionic-framework/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/dbeaver-dbeaver/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/apple-container/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -131,8 +131,8 @@
 <url><loc>https://devtools-hub.pages.dev/tools/thealgorithms-c-plus-plus/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/lutzroeder-netron/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/zeroclaw-labs-zeroclaw/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/zeromicro-go-zero/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/podman-container-tools-podman/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/zeromicro-go-zero/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/davila7-claude-code-templates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/floating-ui-floating-ui/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/signoz-signoz/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -146,8 +146,8 @@
 <url><loc>https://devtools-hub.pages.dev/tools/eugeneyan-applied-ml/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/better-auth-better-auth/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/harvard-edge-cs249r-book/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/simstudioai-sim/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/community-scripts-proxmoxve/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/simstudioai-sim/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/sipeed-picoclaw/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/labring-fastgpt/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/gabime-spdlog/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -181,10 +181,10 @@
 <url><loc>https://devtools-hub.pages.dev/tools/heartcombo-devise/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/urfave-cli/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/delgan-loguru/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/paddlepaddle-paddle/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/dnshe-dnshe-freedomains/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/getsops-sops/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/paddlepaddle-paddle/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/magicuidesign-magicui/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/getsops-sops/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/lukasmasuch-best-of-ml-python/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/dylanaraps-neofetch/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/mikeroyal-self-hosting-guide/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -257,8 +257,8 @@
 <url><loc>https://devtools-hub.pages.dev/tools/piebald-ai-claude-code-system-prompts/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/vercel/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/fullstorydev-grpcurl/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/langgptai-langgpt/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/l0ng-ai-openidea/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/langgptai-langgpt/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/infracost-infracost/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/majd-ipatool/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/icloud-photos-downloader-icloud-photos-downloader/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -295,8 +295,8 @@
 <url><loc>https://devtools-hub.pages.dev/tools/higress-group-higress/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/quasar-quasar/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/devexpress-testcafe/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://devtools-hub.pages.dev/tools/swiftgen-swiftgen/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/prusa3d-prusaslicer/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://devtools-hub.pages.dev/tools/swiftgen-swiftgen/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/certimate-go-certimate/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/databasus-databasus/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://devtools-hub.pages.dev/tools/coaidev-coai/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
